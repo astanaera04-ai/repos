@@ -27,7 +27,7 @@ Everything compiles with **Java 21** and has no external dependencies except the
 | [DAA_ASS_4 — Patient Zero](src/univ_assignments/DAA_ASS_4) | Edit distance, LCS, **KMP**, **Rabin–Karp**, DP on a tree; timing benchmarks ([report](src/univ_assignments/DAA_ASS_4/README.md)) |
 | [ADS_ASS_1](src/univ_assignments/ADS_ASS_1) | Recursion tasks (digits, factorial, Fibonacci, …) |
 | [ADS_ASS_2](src/univ_assignments/ADS_ASS_2) | Own **linked list** of bank accounts with a console menu |
-| [ADS_ASS_3](src/univ_assignments/ADS_ASS_3) | Bubble sort vs **quicksort**, linear vs binary search, with time measurements |
+| [ADS_ASS_3](src/univ_assignments/ADS_ASS_3) | Bubble sort vs **quicksort** and linear search, with time measurements |
 | [ADS_ASS_4](src/univ_assignments/ADS_ASS_4) | Graphs: **BFS & DFS**, experiments on graph size |
 | [ADS_BONUS](src/univ_assignments/ADS_BONUS) | Weighted graph + **Dijkstra's shortest paths** |
 
