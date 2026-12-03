@@ -14,17 +14,8 @@ public class Magazine extends Item{
         this.issue = issue;
     }
 
-    public void returnItem(){
-        if (getisBorrowed()){
-            System.out.println("=== Алу ===");
-            System.out.println(getTitle() + " алынды! ✅");
-        }else {
-            System.out.println("=== Алу ===");
-            System.out.println("❌ " + getTitle() + " бұрын алынған!");
-        }
-    }
+    @Override
     public void getInfo(){
-        System.out.println("=== Кітапхана ===");
         System.out.println("Журнал: " + getTitle() + ", " + " Автор: " + getAuthor() + ", №" + getissue());
     }
     @Override

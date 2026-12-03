@@ -32,5 +32,16 @@ public  abstract class Item implements Readable {
         this.isBorrowed = isBorrowed;
     }
 
+    // Кітап та, журнал да бірдей қайтарылады, сондықтан бұл әдіс ортақ класта
+    @Override
+    public void returnItem(){
+        if (isBorrowed){
+            isBorrowed = false;
+            System.out.println("✅ " + title + " қайтарылды!");
+        } else {
+            System.out.println("❌ " + title + " алынбаған, қайтаруға болмайды!");
+        }
+    }
+
     public abstract void read();
 }

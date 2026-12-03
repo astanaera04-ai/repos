@@ -1,31 +1,33 @@
 package OOP.Footballers;
 
-import java.util.ArrayList;
-
 public class Main {
-    static void main(String[] args) {
-//        int i =1;
-//        do {
-//            System.out.println(i+" ");
-//            i*=2;
-//
-//
-//        }while(i<20);
+    public static void main(String[] args) {
+        Club kairat = new Club("Kairat", "kaz");
+        Club astana = new Club("Astana", "kaz");
 
-        Footballer f1 = new Footballer(1,"Bek" , "Orazbek");
-        Footballer f2 = new Footballer(2 , "Beko", "Urazbek");
-        ArrayList<Footballer> footballers = new ArrayList<>();
-        footballers.add(f2);
-        footballers.add(f1);
+        Footballer f1 = new Footballer(1, "Bek", "Orazbek", "Шабуылшы");
+        Footballer f2 = new Footballer(2, "Beko", "Urazbek", "Жартылай қорғаушы");
+        Footballer f3 = new Footballer(3, "Arman", "Seitov", "Қақпашы");
 
-//        f1.id = 1;
-//        f1.name = "bek";
-//        f1.surname = "or";
+        kairat.addFootballer(f1);
+        kairat.addFootballer(f2);
+        kairat.addFootballer(f3);
+        System.out.println();
 
-        f2.getinfo();
+        f1.scoreGoal();
+        f1.scoreGoal();
+        f2.scoreGoal();
+        System.out.println();
 
-        Club kairat = new Club();
-        kairat.clubName="Kairat";
-        kairat.state = "kaz";
+        kairat.showSquad();
+        System.out.println("🏆 Үздік бомбардир: " + kairat.topScorer().getFullName());
+        System.out.println();
+
+        kairat.transfer(2, astana);
+        kairat.removeFootballer(10);
+        System.out.println();
+
+        kairat.showSquad();
+        astana.showSquad();
     }
 }

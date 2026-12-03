@@ -14,18 +14,8 @@ public class Book extends Item{
         this.pages = pages;
     }
 
-    public void returnItem(){
-        if (getisBorrowed()){
-            System.out.println("=== Алу ===");
-            System.out.println(getTitle() + " алынды! ✅");
-        }else {
-            System.out.println("=== Алу ===");
-            System.out.println("❌ " + getTitle() + " бұрын алынған!");
-        }
-    }
-
+    @Override
     public void getInfo(){
-        System.out.println("=== Кітапхана ===");
         System.out.println("Кітап: " + getTitle() + ", " + " Автор: " + getAuthor() + ", " + getPages() + " бет");
     }
 

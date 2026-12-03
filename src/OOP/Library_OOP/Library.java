@@ -31,10 +31,47 @@ public class Library {
         System.out.println("❌ " + title + " табылмады!");
     }
 
+    public void returnItem(String title){
+        Item item = findItem(title);
+        if (item == null){
+            System.out.println("❌ " + title + " табылмады!");
+            return;
+        }
+        item.returnItem();
+    }
+
+    public void readItem(String title){
+        Item item = findItem(title);
+        if (item == null){
+            System.out.println("❌ " + title + " табылмады!");
+            return;
+        }
+        item.read();
+    }
+
+    public Item findItem(String title){
+        for (Item item : items){
+            if (item.getTitle().equals(title)){
+                return item;
+            }
+        }
+        return null;
+    }
+
+    public void showAvailable(){
+        System.out.println("=== Қолжетімді ===");
+        for (Item item : items){
+            if (!item.getisBorrowed()){
+                item.getInfo();
+            }
+        }
+    }
+
     public void showAll(){
         System.out.println("=== " + name + " ===");
         for (Item item : items){
             item.getInfo();
+            System.out.println("   " + (item.getisBorrowed() ? "Алынған ❌" : "Сөреде ✅"));
         }
     }
 
