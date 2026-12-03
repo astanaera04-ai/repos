@@ -31,6 +31,12 @@ Everything compiles with **Java 21** and has no external dependencies except the
 | [ADS_ASS_4](src/univ_assignments/ADS_ASS_4) | Graphs: **BFS & DFS**, experiments on graph size |
 | [ADS_BONUS](src/univ_assignments/ADS_BONUS) | Weighted graph + **Dijkstra's shortest paths** |
 
+### LeetCode — [`src/leetcode_tasks`](src/leetcode_tasks)
+
+30+ solved problems grouped by topic: arrays, hashing, two pointers, sliding window, stack,
+binary search, linked list, trees, dynamic programming and strings
+([full list](src/leetcode_tasks/README.md)).
+
 ### OOP projects — `src/OOP`
 
 Bank system (accounts, credit/savings, custom exceptions) · Library · Hospital · Shop · Phones ·
@@ -48,7 +54,7 @@ src/
 ├── univ_assignments/  # graded university assignments (patterns, algorithms, DB)
 ├── OOP/               # OOP practice projects
 ├── Collections/       # ArrayList, LinkedList, Set practice + own linked list
-├── leetcode_tasks/    # LeetCode: Plus One, Summary Ranges, Best Time to Buy and Sell Stock, …
+├── leetcode_tasks/    # 30+ LeetCode problems by topic (arrays, two pointers, stack, trees, DP, …)
 ├── HabitRoutine/      # small console habit planner
 ├── Learn_java/        # 69 beginner exercises (esep = "task")
 └── draft/             # experiments (incl. a Builder for pizza)
