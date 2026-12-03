@@ -32,8 +32,8 @@ public class SmartPhone extends Phone implements Chargeable{
                     "❌ Зарядтау мөлшері 0-ден көп болуы керек!"
             );
         }
-        setBatery(getBatery() + amount);
-        if (getBatery() >= 100) {
+        setBatery(Math.min(100, getBatery() + amount)); // 100%-дан аспайды
+        if (getBatery() == 100) {
             System.out.println("Батарея толық: 100% ✅");
         } else {
             System.out.println(getBrand() + " зарядталуда... ⚡ Батарея: " + getBatery()+ " %");

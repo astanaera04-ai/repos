@@ -21,5 +21,18 @@ public class Main {
         products.get(1).sell(5);
         products.get(2).sell(2);
         products.get(3).sell(1);
+        products.get(2).sell(10); // ❌ қойма жеткіліксіз
+
+        System.out.println("\n=== Қойманы толықтыру ===");
+        products.get(0).restock(20);
+        products.get(2).restock(3);
+
+        System.out.println("\n=== Қорытынды ===");
+        int total = 0;
+        for (Product p : products) {
+            p.showInfo();
+            total += p.totalValue();
+        }
+        System.out.println("Қоймадағы тауарлардың жалпы құны: " + total + " тг");
     }
 }

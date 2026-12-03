@@ -20,8 +20,13 @@ public class ElectroProduct extends Product{
             }
         }
         else {
-            System.out.println("❌ " + name + " мерзімі біткен, сатуға болмайды!");
+            System.out.println("❌ " + name + " кепілдігі жоқ, сатуға болмайды!");
         }
     }
 
+    @Override
+    public void showInfo(){
+        super.showInfo();
+        System.out.println("   Кепілдік: " + warrantyMonths + " ай");
+    }
 }

@@ -24,4 +24,10 @@ public class FoodProduct extends Product {
 
 
     }
+
+    @Override
+    public void showInfo(){
+        super.showInfo();
+        System.out.println("   Жарамдылық мерзімі: " + expiryDays + " күн");
+    }
 }

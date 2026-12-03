@@ -4,31 +4,36 @@ import java.util.ArrayList;
 
 public class Main {
     public static void main(String[] args) {
-        SmartPhone phone  = new SmartPhone("iPhone", 89, 128);
-//        phone.call();
-//        phone.connect();
-//        phone.installApp("WhatsApp");
-//        phone.showBattery();
-//        phone.charge(15);
-//        phone.connect();
+        SmartPhone phone = new SmartPhone("iPhone", 89, 128);
+        phone.call();
+        phone.connect();
+        phone.installApp("WhatsApp");
+        phone.showBattery();
+
+        System.out.println("\n=== Зарядтау ===");
+        try {
+            phone.charge(5);
+            phone.charge(15);   // 100%-дан аспайды
+            phone.charge(-10);  // ❌ қате
+        } catch (InvalidBatteryException e) {
+            System.out.println(e.getMessage());
+        }
+        phone.showBattery();
 
         ArrayList<Phone> phones = new ArrayList<>();
-        phones.add(new SmartPhone("Iphone", 55, 128));
+        phones.add(phone);
         phones.add(new BasicPhone("Nokia", 75, "Kcell"));
         phones.add(new BasicPhone("Sony", 65, "Beeline"));
-        phones.add(new SmartPhone("Iphone", 55, 8));
+        phones.add(new SmartPhone("Samsung", 55, 8));
 
-        try{
-            phone.charge(-10);
-        } catch (InvalidBatteryException e){
-            System.out.println("❌ Зарядтау мөлшері 0-ден көп болуы керек!");
-        }
-        System.out.println("=== Барлық телефондар ===");
-        for (Phone p : phones){
+        System.out.println("\n=== Барлық телефондар ===");
+        for (Phone p : phones) {
             p.call();
-            p.connect();
+            p.connect(); // полиморфизм: смартфон 5G, қарапайым телефон 2G
+            if (p instanceof Chargeable chargeable) {
+                chargeable.showBattery();
+            }
             System.out.println();
         }
-
     }
 }

@@ -17,5 +17,8 @@ abstract public class Product implements Sellable {
     public void showInfo(){
         System.out.println("Өнім: " + name + ", " + "Баға: " + price + " Қойма: " + stock);
     }
+    public int totalValue(){
+        return price * stock;
+    }
     public abstract void sell(int quantity);
 }
